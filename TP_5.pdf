@@ -1,0 +1,36 @@
+function lancerQuiz() {
+    // Tableau des questions
+    let questions = [
+        ["Quelle est la capitale de la France ?", "paris"],
+        ["Combien font 2 + 2 ?", "4"],
+        ["Quelle est la couleur du ciel ?", "bleu"]
+    ];
+
+    let score = 0;
+
+    for (let i = 0; i < questions.length; i++) {
+        let reponse = prompt(questions[i][0]);
+
+        if (reponse.toLowerCase() === questions[i][1]) {
+            alert("Réponse juste ");
+            score++;
+        } else {
+            alert("Réponse fausse ");
+        }
+    }
+
+    alert("Vous avez répondu correctement à " + score + " questions sur " + questions.length);
+}<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz</title>
+</head>
+<body>
+
+<h1>Quiz Interactif</h1>
+<button onclick="lancerQuiz()">Démarrer le Quiz</button>
+
+<script src="TP5.JS1.JS"></script>
+
+</body>
+</htm>
